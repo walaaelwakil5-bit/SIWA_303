@@ -161,8 +161,11 @@ footer{
 
 <script>
 function order(product){
- alert("شكراً لاهتمامك بمنتج: "+product+
- "\nسيتم إضافة خدمة الطلب قريباً.");
+  let phone = "201005428693";
+  let message = "السلام عليكم، أريد طلب منتج: " + product;
+  let url = "https://wa.me/" + phone + "?text=" + encodeURIComponent(message);
+  window.open(url, "_blank");
+}
 }
 </script>
 
